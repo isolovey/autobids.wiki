@@ -1,4 +1,4 @@
-To allow autobids access to your project files, you need to add the user *bidsdump* to your access group on the CFMM DICOM Server. Instructions to do this are as follows: 
+To allow autobids access to your project files, you need to add the `BIDSDump` group to your project's group on the CFMM DICOM Server. Instructions to do this are as follows: 
 
 - Navigate to [https://dicom.cfmm.robarts.ca](https://dicom.cfmm.robarts.ca) and log in with your Western credentials
 - Go to the *Groups* tab and click the pencil icon next to your project to edit
